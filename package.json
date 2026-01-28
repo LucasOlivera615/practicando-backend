@@ -1,0 +1,26 @@
+{
+  "name": "practicando-backend",
+  "version": "1.0.0",
+  "description": "practicing",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LucasOlivera615/practicando-backend.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LucasOlivera615/practicando-backend/issues"
+  },
+  "homepage": "https://github.com/LucasOlivera615/practicando-backend#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.3",
+    "nodemon": "^3.1.11"
+  },
+  "keywords": []
+}
